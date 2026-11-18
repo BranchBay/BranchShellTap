@@ -1,9 +1,9 @@
 cask "branchshell" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "1.0.6"
-  sha256 arm:   "dcc7c5eb8956a1d051eb4865fb322c4510163c8ef54954b690ee4c45036e0b2e",
-         intel: "2baf0a9308293c99d9dfcb5a296af937edc9d45e818834321bbd9a3b80ae4713"
+  version "1.1.0"
+  sha256 arm:   "2578941e952766da45a456db32ebb93825030efc68b90c40498d7dd50cd2eca4",
+         intel: "85221d9b1a9aecb48f9bcf31215ee2136421e55a270efe70963b2790d01db5af"
 
   url "https://releases.branchbay.dev/branchshell/releases/#{version}/branch-shell-#{version}-macos-#{arch}.dmg"
   name "BranchShell"
