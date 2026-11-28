@@ -1,7 +1,7 @@
 # Maintainer: BranchShell <contact@branchbay.dev>
 pkgname=branchshell-bin
-_version=1.1.1
-pkgver=1.1.1
+_version=1.1.2
+pkgver=1.1.2
 pkgrel=1
 pkgdesc="SSH client and BranchBay's terminal"
 arch=('x86_64' 'aarch64')
@@ -14,8 +14,8 @@ provides=('branchshell')
 conflicts=('branchshell' 'branchshell-bin' 'branchshell-beta-bin')
 source_x86_64=("branch-shell-${_version}-linux-x86_64.tar.gz::https://releases.branchbay.dev/branchshell/releases/${_version}/branch-shell-${_version}-linux-x86_64.tar.gz")
 source_aarch64=("branch-shell-${_version}-linux-aarch64.tar.gz::https://releases.branchbay.dev/branchshell/releases/${_version}/branch-shell-${_version}-linux-aarch64.tar.gz")
-sha256sums_x86_64=('e13c7d28422d1fbb0622f11018bf4ae51fa3cc997ab397440b94e302ca8ad3df')
-sha256sums_aarch64=('80f2cc43585ba98567699d157eda56dcc3d6965e30851f2f692077df8891e06a')
+sha256sums_x86_64=('2e54228bef47ada59b62919dc07e340d18ef979c6a192fd31946e3f1e7f22372')
+sha256sums_aarch64=('adb42fb375f075758eec6de18481c6d98ea8ba9b37ead7f705bb2cebab6ed1e1')
 
 package() {
   cd "branch-shell-${_version}-linux-${CARCH}"

@@ -3,9 +3,9 @@ class Branchshell < Formula
   homepage "https://branchbay.dev/branchshell"
   # A URL outside any block, so the formula loads on macOS too, where
   # `depends_on :linux` then refuses it.
-  url "https://releases.branchbay.dev/branchshell/releases/1.1.1/branch-shell-1.1.1-linux-x86_64.tar.gz"
-  version "1.1.1"
-  sha256 "e13c7d28422d1fbb0622f11018bf4ae51fa3cc997ab397440b94e302ca8ad3df"
+  url "https://releases.branchbay.dev/branchshell/releases/1.1.2/branch-shell-1.1.2-linux-x86_64.tar.gz"
+  version "1.1.2"
+  sha256 "2e54228bef47ada59b62919dc07e340d18ef979c6a192fd31946e3f1e7f22372"
   license :cannot_represent
 
   depends_on "dbus"
@@ -15,8 +15,8 @@ class Branchshell < Formula
 
   on_linux do
     on_arm do
-      url "https://releases.branchbay.dev/branchshell/releases/1.1.1/branch-shell-1.1.1-linux-aarch64.tar.gz"
-      sha256 "80f2cc43585ba98567699d157eda56dcc3d6965e30851f2f692077df8891e06a"
+      url "https://releases.branchbay.dev/branchshell/releases/1.1.2/branch-shell-1.1.2-linux-aarch64.tar.gz"
+      sha256 "adb42fb375f075758eec6de18481c6d98ea8ba9b37ead7f705bb2cebab6ed1e1"
     end
   end
 
