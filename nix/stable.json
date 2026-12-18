@@ -1,21 +1,21 @@
 {
-  "version": "1.1.2",
+  "version": "1.2.0",
   "systems": {
     "aarch64-darwin": {
-      "url": "https://releases.branchbay.dev/branchshell/releases/1.1.2/BranchShell-1.1.2-macos-aarch64.app.zip",
-      "hash": "sha256-c3JgbNrqsTK77RLIM2MCVu6WUJo8WsRKhZWwlNful+g="
+      "url": "https://releases.branchbay.dev/branchshell/releases/1.2.0/BranchShell-1.2.0-macos-aarch64.app.zip",
+      "hash": "sha256-nU9t1iw7EnUx8Jg6KFqGhDSwbCAKHClhj/AceeeXd3o="
     },
     "x86_64-darwin": {
-      "url": "https://releases.branchbay.dev/branchshell/releases/1.1.2/BranchShell-1.1.2-macos-x86_64.app.zip",
-      "hash": "sha256-TF0+UEA4CKjebLLJunkw7sbu5yNJdm09XCvdW1EoWAQ="
+      "url": "https://releases.branchbay.dev/branchshell/releases/1.2.0/BranchShell-1.2.0-macos-x86_64.app.zip",
+      "hash": "sha256-3pcoGHIc6m89qu/+o9i6YZeJzZTRcD3lcgoSoVH71pI="
     },
     "x86_64-linux": {
-      "url": "https://releases.branchbay.dev/branchshell/releases/1.1.2/branch-shell-1.1.2-linux-x86_64.tar.gz",
-      "hash": "sha256-LlQii+9HraWbYpGdwH40DRjvl5xqGS/TGUbj8efyI3I="
+      "url": "https://releases.branchbay.dev/branchshell/releases/1.2.0/branch-shell-1.2.0-linux-x86_64.tar.gz",
+      "hash": "sha256-G3pkFM2nRnscS8tq6m5ti993LhBGcn6OW4CaHZMnBBc="
     },
     "aarch64-linux": {
-      "url": "https://releases.branchbay.dev/branchshell/releases/1.1.2/branch-shell-1.1.2-linux-aarch64.tar.gz",
-      "hash": "sha256-rbQvs3XwdXWO7G3hhIHG2Y6oups36tf3Bbss66tu0eE="
+      "url": "https://releases.branchbay.dev/branchshell/releases/1.2.0/branch-shell-1.2.0-linux-aarch64.tar.gz",
+      "hash": "sha256-9AaiwQsTzehOdgC2Nov0V1tDmQFLqITjgaCwc5YD+xY="
     }
   }
 }
