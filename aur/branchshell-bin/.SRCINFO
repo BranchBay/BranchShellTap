@@ -1,6 +1,6 @@
 pkgbase = branchshell-bin
 	pkgdesc = SSH client and BranchBay's terminal
-	pkgver = 1.2.0
+	pkgver = 1.2.2
 	pkgrel = 1
 	url = https://branchbay.dev/branchshell
 	arch = x86_64
@@ -18,9 +18,9 @@ pkgbase = branchshell-bin
 	conflicts = branchshell
 	conflicts = branchshell-bin
 	conflicts = branchshell-beta-bin
-	source_x86_64 = branch-shell-1.2.0-linux-x86_64.tar.gz::https://releases.branchbay.dev/branchshell/releases/1.2.0/branch-shell-1.2.0-linux-x86_64.tar.gz
-	sha256sums_x86_64 = 1b7a6414cda7467b1c4bcb6aea6e6d8bdf772e1046727e8e5b809a1d93270417
-	source_aarch64 = branch-shell-1.2.0-linux-aarch64.tar.gz::https://releases.branchbay.dev/branchshell/releases/1.2.0/branch-shell-1.2.0-linux-aarch64.tar.gz
-	sha256sums_aarch64 = f406a2c10b13cde84e7600b6368bf4575b4399014ba884e381a0b0739603fb16
+	source_x86_64 = branch-shell-1.2.2-linux-x86_64.tar.gz::https://releases.branchbay.dev/branchshell/releases/1.2.2/branch-shell-1.2.2-linux-x86_64.tar.gz
+	sha256sums_x86_64 = ee9724e6603c65be93fc1084ad2715921bf439665aac2b7a7e477d42c572bb04
+	source_aarch64 = branch-shell-1.2.2-linux-aarch64.tar.gz::https://releases.branchbay.dev/branchshell/releases/1.2.2/branch-shell-1.2.2-linux-aarch64.tar.gz
+	sha256sums_aarch64 = 5bed9167816ca36081318eac3f310eed5093739105294da5a14a453557a0c9d3
 
 pkgname = branchshell-bin
